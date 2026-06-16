@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+python_env/
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.log
+node_modules/
+
+# Game Engine (if using Godot/Unity)
+.godot/
+Library/
+*.csproj
+*.sln
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temp files
+*.tmp
+*.bak
